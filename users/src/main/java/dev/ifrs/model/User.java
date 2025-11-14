@@ -11,6 +11,7 @@ public class User extends PanacheEntity {
 
     private String name;
     private String email;
+    private Integer idade;
 
 
 }
